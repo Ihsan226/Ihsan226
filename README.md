@@ -1,10 +1,14 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:FF8FAB,50:7AA2F7,100:1f2937&section=header&text=&fontSize=0" alt="Sakura and night sky wave banner" />
+
 <div align="center">
 
-# Hi, I'm Ihsan 👋
+# 🌸 Hi, I'm Ihsan 👋
 
-### Computer Science Graduate · Web Developer · Data Enthusiast
+### こんにちは、イフサンです。
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+practical+web+applications;Turning+workflows+into+useful+software;Exploring+data+and+machine+learning;Learning+Japanese+step+by+step" alt="Typing introduction" />
+**Computer Science Graduate · Web Developer · Data Enthusiast**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=FF8FAB&center=true&vCenter=true&width=620&lines=Building+practical+web+applications;Turning+workflows+into+useful+software;Exploring+data+and+machine+learning;Learning+Japanese+step+by+step;夢に向かって、前に進もう" alt="Typing introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/Jakarta-Indonesia-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Jakarta, Indonesia" />
@@ -14,9 +18,12 @@
 
 </div>
 
+> **「好きなことを信じて、前に進もう。」**  
+> *Believe in what you love, and keep moving forward.*
+
 ---
 
-## About Me
+## ✨ About Me · 私について
 
 I build web applications and enjoy turning operational workflows into practical, easy-to-use software.
 
@@ -25,7 +32,7 @@ I build web applications and enjoy turning operational workflows into practical,
 - 📊 Exploring data analysis and image classification
 - 🇯🇵 Currently learning Japanese step by step
 
-## Tech Stack
+## 🛠️ Tech Stack · 技術スタック
 
 <div align="center">
 
@@ -49,7 +56,7 @@ I build web applications and enjoy turning operational workflows into practical,
 
 </div>
 
-## Featured Projects
+## 🚀 Featured Projects · プロジェクト
 
 | Project | Description | Main Technologies |
 | --- | --- | --- |
@@ -57,7 +64,17 @@ I build web applications and enjoy turning operational workflows into practical,
 | **[Undertone](https://github.com/Ihsan226/Undertone)** | CRISP-DM image classification pipeline covering data preparation, model training, evaluation, and CLI prediction. | Python · scikit-learn · pandas |
 | **[Kedai Kopi](https://github.com/Ihsan226/kedaikopi)** | Responsive coffee shop e-commerce front end with catalog, cart, checkout, account pages, and admin dashboard. | HTML · CSS · JavaScript |
 
-## GitHub Stats
+## 🇯🇵 Japanese Journey · 日本語の勉強
+
+```text
+Hiragana       █░░░░░░░░░  Learning
+Katakana       ░░░░░░░░░░  Next step
+Conversation   ░░░░░░░░░░  In progress
+```
+
+One small step every day, toward a bigger dream. **頑張ります！**
+
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -70,6 +87,10 @@ I build web applications and enjoy turning operational workflows into practical,
 
 <div align="center">
 
-**Building useful software, one step at a time.**
+🌸 **Building useful software, one step at a time.** 🌸
+
+**一歩ずつ、夢に近づこう。**
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:1f2937,50:7AA2F7,100:FF8FAB&section=footer&text=&fontSize=0" alt="Sakura and night sky wave footer" />
