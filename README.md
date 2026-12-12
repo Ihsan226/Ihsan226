@@ -8,7 +8,7 @@
 
 **Computer Science Graduate · Web Developer · IT Support**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+practical+web+applications;Turning+workflows+into+useful+software;Certified+Junior+Web+Developer;Learning+Japanese+step+by+step;夢に向かって、前に進もう" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+practical+web+applications;Turning+workflows+into+useful+software;Certified+Junior+Web+Developer;Learning+Japanese+step+by+step" alt="Typing introduction" />
 
 <p>
   <img src="https://img.shields.io/badge/Jakarta-Indonesia-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Jakarta, Indonesia" />
