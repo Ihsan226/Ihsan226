@@ -58,6 +58,7 @@ I build web applications and enjoy turning operational workflows into practical,
 | **[Fynca Analytics](https://github.com/Ihsan226/fynca-analytics.)** | Financial analytics web application with accounting workflows, ratio analysis, dashboards, data import, reporting, and role-based workspaces. | PHP · CodeIgniter 4 · MySQL |
 | **[Kedai Kopi](https://github.com/Ihsan226/kedaikopi)** | Responsive coffee shop e-commerce front end with catalog, cart, checkout, account pages, and admin dashboard. | HTML · CSS · JavaScript |
 | **[Project Pendaftaran Itikaf](https://github.com/Ihsan226/project_pendaftaran_itikaf)** | Mosque itikaf registration and management web application with participant data, schedules, prayer times, donations, and an Android app folder. | PHP · MySQL · Capacitor |
+| **[Nihongo Manabu](https://github.com/Ihsan226/nihongo-manabu)** | Japanese learning web application with hiragana, katakana, kanji, vocabulary, JLPT N5-N1 preparation center, and mock tests. | PHP · CodeIgniter 4 · MySQL |
 
 ## Japanese Journey · 日本語の勉強
 
